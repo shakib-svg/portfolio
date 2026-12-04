@@ -11,7 +11,7 @@
 
   <!-- SEO -->
   <title>Shakib Youssef — Ingénieur IA | Vision, Deep Learning &amp; Signal</title>
-  <meta name="description" content="Shakib Youssef, ingénieur diplômé de l’ENSTA. Vision par ordinateur, deep learning, traitement du signal et IA explicable. Ouvert aux emplois en IA et aux thèses.">
+  <meta name="description" content="Shakib Youssef, ingénieur diplômé de l’ENSTA. Vision par ordinateur, deep learning, traitement du signal et IA explicable. Ingénieur de recherche au LaTIM.">
   <meta name="keywords" content="Shakib Youssef, ENSTA Paris, signal processing, deep learning, computer vision, anomaly detection, explainable AI, trustworthy AI, medical AI, CIFRE, IFP Energies Nouvelles">
   <meta name="author" content="Shakib Youssef">
 
@@ -21,7 +21,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://shakib-svg.github.io/">
   <meta property="og:title" content="Shakib Youssef — Ingénieur IA | Vision, Deep Learning &amp; Signal">
-  <meta property="og:description" content="Shakib Youssef, ingénieur diplômé de l’ENSTA. Vision par ordinateur, deep learning, traitement du signal et IA explicable. Ouvert aux emplois en IA et aux thèses.">
+  <meta property="og:description" content="Shakib Youssef, ingénieur diplômé de l’ENSTA. Vision par ordinateur, deep learning, traitement du signal et IA explicable. Ingénieur de recherche au LaTIM.">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:locale:alternate" content="ar_LB">
@@ -29,7 +29,7 @@
   <!-- Twitter -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Shakib Youssef — Ingénieur IA | Vision, Deep Learning &amp; Signal">
-  <meta name="twitter:description" content="Shakib Youssef, ingénieur diplômé de l’ENSTA. Vision par ordinateur, deep learning, traitement du signal et IA explicable. Ouvert aux emplois en IA et aux thèses.">
+  <meta name="twitter:description" content="Shakib Youssef, ingénieur diplômé de l’ENSTA. Vision par ordinateur, deep learning, traitement du signal et IA explicable. Ingénieur de recherche au LaTIM.">
   <meta name="twitter:image" content="https://shakib-svg.github.io/profile.jpg">
   <meta property="og:image" content="https://shakib-svg.github.io/profile.jpg">
 
@@ -138,7 +138,7 @@
       <div class="hero-main">
         <p class="hero-status reveal">
           <span class="pulse-dot" aria-hidden="true"></span>
-          <span data-i18n="hero.status">Ouvert aux emplois en IA et aux thèses</span>
+          <span data-i18n="hero.status">Ingénieur de recherche au LaTIM</span>
         </p>
 
         <p class="hero-credential reveal" data-i18n="hero.credential">Ingénieur diplômé de l’ENSTA · Promotion 2026</p>
@@ -287,7 +287,17 @@
 
         <div class="timeline-item reveal">
           <div class="tl-marker"></div>
-          <div class="tl-date mono" data-i18n="exp.e1.date">2026 · Début en mars</div>
+          <div class="tl-date mono" data-i18n="exp.e0.date">Depuis le 1er déc. 2026</div>
+          <div class="tl-content">
+            <h3 data-i18n="exp.e0.role">Ingénieur de recherche</h3>
+            <p class="tl-org" data-i18n="exp.e0.org">LaTIM / Université de Bretagne Occidentale · Brest</p>
+            <ul class="tl-bullets"><li data-i18n="exp.e0.b1">Contribution au projet de recherche ReBone, à l’hôpital Morvan (CHU de Brest).</li></ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="tl-marker"></div>
+          <div class="tl-date mono" data-i18n="exp.e1.date">Mars – sept. 2026</div>
           <div class="tl-content">
             <h3><span data-i18n="exp.e1.role">Vision par ordinateur &amp; IA pour la détection d&#x27;anomalies</span> <span class="role-badge" data-i18n="exp.badge.pfe">Stage de fin d’études</span></h3>
             <p class="tl-org" data-i18n="exp.e1.org">IFP Énergies Nouvelles · Lyon, France</p>
@@ -359,11 +369,17 @@
   <section id="projects" class="section section-alt">
     <div class="section-inner">
       <div class="section-label mono reveal"><span class="ch">CH·04</span><span data-i18n="proj.label">PROJETS</span></div>
-      <h2 class="section-title reveal" data-i18n="proj.title">Projets de recherche &amp; d&#x27;ingénierie</h2>
+      <h2 id="projects-heading" class="section-title reveal" data-i18n="proj.title">Projets de recherche &amp; d&#x27;ingénierie</h2>
 
+      <div class="project-filters" hidden role="group" aria-labelledby="projects-heading">
+          <button type="button" data-filter="all" data-i18n="filter.all" aria-pressed="true">Tous</button>
+          <button type="button" data-filter="imaging" data-i18n="filter.imaging" aria-pressed="false">Imagerie médicale</button>
+          <button type="button" data-filter="vision" data-i18n="filter.vision" aria-pressed="false">Vision multi-caméras</button>
+          <button type="button" data-filter="signals" data-i18n="filter.signals" aria-pressed="false">Signaux EEG</button>
+        </div>
       <div class="projects-grid">
 
-        <article class="project-card reveal">
+        <article class="project-card reveal" data-topic="imaging">
           <div class="pc-head">
             <span class="pc-id mono">P·01</span>
             <span class="pc-period mono" data-i18n="proj.p1.date">Sept. 2025 — Mars 2026</span>
@@ -376,7 +392,7 @@
           </div>
         </article>
 
-        <article class="project-card reveal">
+        <article class="project-card reveal" data-topic="imaging">
           <div class="pc-head">
             <span class="pc-id mono">P·02</span>
             <span class="pc-period mono" data-i18n="proj.p2.date">Déc. 2024 — Juil. 2025</span>
@@ -389,7 +405,7 @@
           </div>
         </article>
 
-        <article class="project-card reveal">
+        <article class="project-card reveal" data-topic="vision">
           <div class="pc-head">
             <span class="pc-id mono">P·03</span>
             <span class="pc-period mono" data-i18n="proj.p3.date">Sept. 2024 — Mai 2025</span>
@@ -402,7 +418,7 @@
           </div>
         </article>
 
-        <article class="project-card reveal">
+        <article class="project-card reveal" data-topic="signals">
           <div class="pc-head">
             <span class="pc-id mono">P·04</span>
             <span class="pc-period mono" data-i18n="proj.p4.date">Mars 2024 — Juil. 2024</span>
