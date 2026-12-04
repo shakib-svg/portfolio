@@ -120,7 +120,11 @@ const TRANSLATIONS = {
     "nav.cvAria": "Télécharger le CV (PDF)",
     "lang.groupLabel": "Choix de la langue",
     "theme.toggle": "Basculer entre thème clair et sombre",
-    "hero.status": "Ouvert aux emplois en IA et aux thèses",
+    "filter.all": "Tous",
+    "filter.imaging": "Imagerie médicale",
+    "filter.vision": "Vision multi-caméras",
+    "filter.signals": "Signaux EEG",
+    "hero.status": "Ingénieur de recherche au LaTIM",
     "hero.name": "Shakib<br><em>Youssef</em>",
     "hero.headline": "Vision par ordinateur, deep learning & traitement du signal",
     "hero.sub": "Je développe des méthodes d’IA pour analyser des signaux et des images, détecter les anomalies et comprendre les prédictions des modèles. Mon expérience couvre la recherche appliquée en milieu industriel et médical.",
@@ -169,7 +173,11 @@ const TRANSLATIONS = {
     "exp.title": "Parcours professionnel",
     "exp.badge.pfe": "Stage de fin d’études",
     "exp.badge.intern": "Stage",
-    "exp.e1.date": "2026 · Début en mars",
+    "exp.e0.date": "Depuis le 1er déc. 2026",
+    "exp.e0.role": "Ingénieur de recherche",
+    "exp.e0.org": "LaTIM / Université de Bretagne Occidentale · Brest",
+    "exp.e0.b1": "Contribution au projet de recherche ReBone, à l’hôpital Morvan (CHU de Brest).",
+    "exp.e1.date": "Mars – sept. 2026",
     "exp.e1.role": "Vision par ordinateur & IA pour la détection d'anomalies",
     "exp.e1.org": "IFP Énergies Nouvelles · Lyon, France",
     "exp.e1.b1": "Développement de modèles de détection d'anomalies non supervisée sur séries temporelles industrielles par encodage signal-vers-image (GAF, MTF), autoencodeurs convolutifs et CNN.",
@@ -282,7 +290,11 @@ const TRANSLATIONS = {
     "nav.cvAria": "Download CV (PDF)",
     "lang.groupLabel": "Language selection",
     "theme.toggle": "Toggle light/dark theme",
-    "hero.status": "Open to AI roles & PhD opportunities",
+    "filter.all": "All",
+    "filter.imaging": "Medical imaging",
+    "filter.vision": "Multi-camera vision",
+    "filter.signals": "EEG signals",
+    "hero.status": "Research Engineer at LaTIM",
     "hero.name": "Shakib<br><em>Youssef</em>",
     "hero.headline": "Computer vision, deep learning & signal processing",
     "hero.sub": "I develop AI methods to analyse signals and images, detect anomalies and understand model predictions. My experience spans applied research in industrial and medical settings.",
@@ -331,7 +343,11 @@ const TRANSLATIONS = {
     "exp.title": "Professional experience",
     "exp.badge.pfe": "Graduation internship",
     "exp.badge.intern": "Internship",
-    "exp.e1.date": "2026 · Started in March",
+    "exp.e0.date": "Since 1 Dec 2026",
+    "exp.e0.role": "Research Engineer",
+    "exp.e0.org": "LaTIM / Université de Bretagne Occidentale · Brest",
+    "exp.e0.b1": "Contributing to the ReBone research project at Morvan Hospital (CHU de Brest).",
+    "exp.e1.date": "Mar – Sep 2026",
     "exp.e1.role": "Computer vision & AI for anomaly detection",
     "exp.e1.org": "IFP Énergies Nouvelles · Lyon, France",
     "exp.e1.b1": "Developing unsupervised anomaly detection models for industrial time series through signal-to-image encoding (GAF, MTF), convolutional autoencoders and CNNs.",
@@ -444,7 +460,11 @@ const TRANSLATIONS = {
     "nav.cvAria": "تنزيل السيرة الذاتية (PDF)",
     "lang.groupLabel": "اختيار اللغة",
     "theme.toggle": "التبديل بين الوضع الفاتح والداكن",
-    "hero.status": "منفتح على فرص العمل في الذكاء الاصطناعي والدكتوراه",
+    "filter.all": "الكل",
+    "filter.imaging": "التصوير الطبي",
+    "filter.vision": "الرؤية متعددة الكاميرات",
+    "filter.signals": "إشارات تخطيط الدماغ",
+    "hero.status": "مهندس أبحاث في LaTIM",
     "hero.name": "شكيب<br><em>يوسف</em>",
     "hero.headline": "الرؤية الحاسوبية والتعلّم العميق ومعالجة الإشارات",
     "hero.sub": "أطوّر أساليب ذكاء اصطناعي لتحليل الإشارات والصور وكشف الشذوذ وفهم تنبؤات النماذج. تشمل خبرتي البحث التطبيقي في المجالات الصناعية والطبية.",
@@ -493,7 +513,11 @@ const TRANSLATIONS = {
     "exp.title": "المسار المهني",
     "exp.badge.pfe": "تدريب التخرّج",
     "exp.badge.intern": "تدريب",
-    "exp.e1.date": "2026 · بداية التدريب في مارس",
+    "exp.e0.date": "منذ 1 ديسمبر 2026",
+    "exp.e0.role": "مهندس أبحاث",
+    "exp.e0.org": "LaTIM / جامعة بريتاني الغربية · بريست",
+    "exp.e0.b1": "المساهمة في مشروع ReBone البحثي في مستشفى مورفان التابع للمركز الاستشفائي الجامعي في بريست.",
+    "exp.e1.date": "مارس – سبتمبر 2026",
     "exp.e1.role": "الرؤية الحاسوبية والذكاء الاصطناعي لكشف الشذوذ",
     "exp.e1.org": "IFP Énergies Nouvelles · ليون، فرنسا",
     "exp.e1.b1": "تطوير نماذج كشف الشذوذ غير الموجَّه على السلاسل الزمنية الصناعية عبر ترميز الإشارة إلى صورة (GAF, MTF) والمشفّرات الذاتية التلافيفية وشبكات CNN.",
@@ -1077,4 +1101,19 @@ if (portrait) {
   const markMissing = () => { portrait.parentElement.classList.add('photo-missing'); };
   portrait.addEventListener('error', markMissing);
   if (portrait.complete && portrait.naturalWidth === 0) markMissing();
+}
+
+const projectFilters = document.querySelector('.project-filters');
+if (projectFilters) {
+  projectFilters.hidden = false;
+  projectFilters.addEventListener('click', event => {
+    const button = event.target.closest('button[data-filter]');
+    if (!button) return;
+    for (const option of projectFilters.querySelectorAll('button')) {
+      option.setAttribute('aria-pressed', String(option === button));
+    }
+    for (const project of document.querySelectorAll('.project-card[data-topic]')) {
+      project.hidden = button.dataset.filter !== 'all' && project.dataset.topic !== button.dataset.filter;
+    }
+  });
 }
