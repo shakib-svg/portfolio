@@ -1172,3 +1172,36 @@ html[dir="rtl"] #progress-bar { right: 0; left: auto; }
   .timeline-item, .project-card, .pub-card, .skill-group, .cert-card { break-inside: avoid; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Section accents, project navigation and current position */
+.hero-panel, .project-card, .pub-card {
+  border-radius: 18px;
+  box-shadow: var(--shadow-sm);
+}
+.hero-panel { border-block-start: 3px solid var(--accent); }
+#experience .timeline-item:first-child .tl-content {
+  border-inline-start: 3px solid var(--accent);
+  padding: clamp(1rem, 3vw, 1.8rem);
+  border-radius: 0 14px 14px 0;
+  background: linear-gradient(110deg, var(--accent-soft), var(--bg));
+}
+#experience .timeline-item:first-child .tl-marker {
+  background: var(--accent); box-shadow: 0 0 0 5px var(--accent-soft);
+}
+.project-filters { display: flex; gap: .55rem; flex-wrap: wrap; margin-block: 1.4rem; }
+.project-filters button {
+  cursor: pointer; font: inherit; font-weight: 600; font-size: .9rem;
+  padding: .5rem .95rem; min-height: 42px; border: 1px solid var(--border-soft);
+  border-radius: 999px; background: var(--bg); color: var(--heading);
+}
+.project-filters button[aria-pressed="true"] { background: var(--heading); color: var(--bg); }
+.project-filters button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.project-filters[hidden], .project-card[hidden] { display: none; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .project-card:hover, .pub-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+  .project-filters button:hover { border-color: var(--accent); }
+}
+@media print {
+  .project-filters { display: none; }
+  .project-card[hidden] { display: block; }
+}
